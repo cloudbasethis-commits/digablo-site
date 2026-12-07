@@ -1,7 +1,7 @@
 {
   "skills": {
     "seo-geo": {
-      "commit": "5ac1a37ebe8baf2c1a4dfcf37ea788df212dbdb1",
+      "commit": "b2f3d038f51440483fc1d45d51c73979104a44b8",
       "computedHash": "3a38d9449cb57e24e14de88045865c237e974b2ccb3ef8127fa84582f5a702c8",
       "skillPath": "skills/seo-geo/SKILL.md",
       "source": "resciencelab/opc-skills",
